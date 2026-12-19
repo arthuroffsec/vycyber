@@ -1,0 +1,32 @@
+nesse projeto, quero que você crie um app que rode no terminal. Igual aquelas ferramentas que você baixa no github onde ela te ajuda a fazer varias coisas, nesse caso o app de terminal focará em CIBERSEGURANÇA PENTESTER e blue tbm, o objetivo desse app é auxiliar na execução de programas e simplificação para explicação dos programas que rodará dentro desse app Ex: nmap, gobuster etc...
+
+INTUITO: o intuito é deixar mais prático a investigação e que quando sair um resultado ele consiga FILTRAR BEM AS INFORMAÇÕES
+Ex: eu peço para executar algo no NMAP e ele filtra a saida de forma simplificada e EXPLICANDO O QUE TÁ ACONTECENDO AQUILO
+
+Quero o app funciona dessa forma:
+Tela interativa onde é dividida em módulos, onde cada módulo tem sua estrutura de criação ou ferramentas rodando, dividido por funcionalidade
+Nesses módulos pode fazer a parte de investigação, reconhecimento, ataque, e outras coisas que você achar interessante colocar.
+
+Caso aquela ferramenta NÃO ESTIVER INSTALADO, você avisar que não está instalado e que deve ser instalado para prosseguir com a execussão da ferramenta
+
+As ferramentas funcionaram de forma normal como é, porém apenas com uns filtros que não deixe MUITA INFORMAÇÃO DESNECESSÁRIA NA TELA.
+
+Outra coisa também é que eu consiga navegar e executar comandos básicos do linux sem ter que sair do aplicativo para ter que rodar isso.
+
+Sofre a aparencia:
+Quero que a aparencia seja BEM GÓTICA, algo macabro e blackmetal, em vermelho e etc
+Além de ter como eu digitar /banner e conseguir trocar a aparencia.
+
+quero que quando eu clicar em /help, aparecer todas as funcionalidades.
+
+O DIFERENCIAL:
+Algo que quero realmente ter de diferenciar nesse app, é que quando eu executar uma ferramenta famosa, tipo nmap, sherlok, gobuster etc, quero que trás TODOS OS SUBCOMANDOS EXPLICADOS DE FORMA MAIS CLARA SEM TER QUE SABER INGLES PARA EU SABER O QUE AQUELE SUBCOMANDO FAZ
+
+Ex: nmap "-Sn" IP{xxx.xxx.xxx.xxx}
+
+explicar o que esse -Sn faz de forma detalhada.
+
+COMO REALIZAR ESSE PROJETO:
+Quero que planeje e divida em etapas,para não ficar pesado, assim melhorando a eficiencia de criação.
+Cada etapa deve ser terminada de forma que eu consiga abrir e analisar o app para que está atendendo e só assim prosseguir, e a cada etapa temrinada, registrar isso em um arquivo "PEOGRESSO.TXT" de tudo que fez naquela etapa e o que fazer na SEGUINTE ETAPA.
+Evitando para que se o token acabar, eu não perder todo o progresso.
